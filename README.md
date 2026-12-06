@@ -253,6 +253,11 @@ The README is now a lightweight entry point. Browse the full directory in the ca
 
 Curated directory of high-ROI Model Context Protocol (MCP) servers focused on **reducing LLM token/API costs**, **accelerating engineering workflows**, **securing local execution**, and highlighting **standout Nov-Dec 2026 releases**.
 
+> **Guard & Cut Token Costs on Any MCP Server Below (1 Command):**
+> - **Free MIT Open Source ([Cicada](https://github.com/feamine709-byte/cicada)):** Wrap any MCP server to prune bloated tool schemas (`--prune-tools`), block 3-strike loops, scrub leaked secrets (`[REDACTED]`), and log to a local `SHA-256` chain:
+>   `cicada --profile agent-guard --mcp-proxy --prune-tools 6 -- <mcp-server-cmd>`
+> - **Commercial Production Agency Edition ([Pulpo](https://feamine709-byte.github.io)):** Single `~532 KB` Rust binary (`<4ms` hit-3 loop kill, Boiling-Frog EMA failover, Zero-Prompt Disk Storage for GDPR/PDPA, and `--mcp-stdio` / n8n HTTP proxy).
+
 ### Cost Reduction, Token Compression, Caching & Security Guardrails
 
 - **[feamine709-byte/cicada](https://github.com/feamine709-byte/cicada)** *[New 2026-12]* - Zero-dependency pure Rust MCP proxy (--mcp-proxy), dynamic tool pruner (--prune-tools), 3-strike loop breaker, [REDACTED] DLP secret scrubber, and SHA-256 flight recorder.
